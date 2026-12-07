@@ -60,7 +60,34 @@
 html[lang="en"] .language-code:first-of-type,html[lang="th"] .language-code:last-of-type{opacity:1;color:#111}
 @media(max-width:900px){.nav-actions{margin-left:auto;margin-right:9px}.nav-actions .nav-cta{display:none}.language-switch{height:40px;padding:0 10px}.menu-btn{flex:none}}
 
-.service-card[role="link"]{cursor:pointer}.service-card[role="link"]:after{content:"Explore services ↗";display:inline-flex;margin-top:22px;padding:9px 13px;border:1px solid rgba(0,0,0,.12);border-radius:999px;font-size:11px;font-weight:800;transition:.25s}.service-card[role="link"]:hover:after{background:var(--acid);border-color:var(--acid);color:#111}.service-card[role="link"]:focus-visible{outline:3px solid #b86f4d;outline-offset:4px}</style>
+.service-card[role="link"]{cursor:pointer}.service-card[role="link"]:after{content:"Explore services ↗";display:inline-flex;margin-top:22px;padding:9px 13px;border:1px solid rgba(0,0,0,.12);border-radius:999px;font-size:11px;font-weight:800;transition:.25s}.service-card[role="link"]:hover:after{background:var(--acid);border-color:var(--acid);color:#111}.service-card[role="link"]:focus-visible{outline:3px solid #b86f4d;outline-offset:4px}
+/* Desktop image sizing and footer refinement */
+@media (min-width:901px){
+  .hero{background-position:center 44%;background-size:cover}
+  .image-panel,.image-panel.small{min-height:390px}
+  .image-panel img,.page-hero-media img,.showcase-card img,.gallery-item img,.visit-photo img{
+    width:100%;height:100%;display:block;object-fit:cover;image-rendering:auto;
+  }
+  .image-panel:hover img,.gallery-item:hover img{transform:none}
+  .page-hero-media{height:390px}
+  .showcase-card{min-height:410px}
+  .gallery-grid{grid-auto-rows:92px;gap:12px;padding-bottom:76px}
+  .gallery-item:nth-child(14){grid-column:span 6;grid-row:span 3}
+  .visit-photo{height:310px}
+  .map-wrap,.map-wrap iframe{min-height:330px}
+  .footer{padding:48px 0 30px}
+  .footer-top{gap:30px;padding-bottom:30px}
+  .footer-grid{gap:24px;padding-top:28px}
+  .footer-bottom{margin-top:30px}
+}
+@media (max-width:900px){
+  .footer{padding:42px 0 84px}
+  .footer-top{gap:16px;padding-bottom:24px}
+  .footer-grid{gap:18px;padding-top:24px}
+  .footer-bottom{margin-top:26px}
+}
+
+</style>
 <style>
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
