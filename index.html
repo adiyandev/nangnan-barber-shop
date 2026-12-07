@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080808">
+<meta name="theme-color" content="#f1ece2">
 <meta name="description" content="NangNan Barber Shop & Salon in Rayong, Thailand. Explore barbering, styling and salon services, see the space and plan your visit.">
 <meta property="og:title" content="NangNan Barber Shop & Salon">
 <meta property="og:description" content="A local barber shop and salon in Rayong, Thailand. Explore services, gallery and visit information.">
@@ -49,6 +49,182 @@
 @media(max-width:900px){.container{width:min(var(--max),calc(100% - 32px))}.nav{height:58px;top:10px;padding-left:17px}.links,.nav>.nav-cta{display:none}.menu-btn{display:grid;place-items:center}.section{padding:85px 0}.section-header,.intro-grid,.page-hero-grid,.service-intro-grid,.about-copy-grid,.visit-grid,.cta-band-grid{grid-template-columns:1fr;gap:28px}.feature-grid{grid-template-columns:1fr;grid-template-rows:repeat(3,300px)}.feature-card.large{grid-row:auto}.service-grid{grid-template-columns:1fr}.image-strip{grid-template-columns:1fr}.image-panel,.image-panel.small{min-height:330px}.process-grid{grid-template-columns:1fr 1fr}.showcase-grid{grid-template-columns:1fr}.showcase-card{min-height:390px}.menu-category-head{grid-template-columns:1fr;gap:12px}.value-grid{grid-template-columns:1fr}.before-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.gallery-item,.gallery-item:nth-child(n){grid-column:span 1;grid-row:span 2}.gallery-item:nth-child(1),.gallery-item:nth-child(5),.gallery-item:nth-child(9),.gallery-item:nth-child(10),.gallery-item:nth-child(14){grid-column:span 2;grid-row:span 3}.page-hero-media{height:360px}.footer-top,.footer-bottom{flex-direction:column}.footer-grid{grid-template-columns:1fr 1fr}.mobile-cta{position:fixed;z-index:120;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px;background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.75);border-radius:22px;backdrop-filter:blur(20px);box-shadow:0 12px 40px rgba(0,0,0,.2)}.mobile-cta a{height:46px;display:grid;place-items:center;border-radius:16px;background:#111;color:#fff;font-size:13px;font-weight:800}.mobile-cta a:first-child{background:var(--acid);color:#111}.scroll-indicator{display:none}.hero-inner{padding-top:145px}.hero-top{margin-bottom:60px}.hero-bottom{flex-direction:column;align-items:flex-start}.hero h1{font-size:clamp(58px,17vw,100px)}.hero-description p{font-size:16px}.page-hero{padding-top:145px}.gallery-head,.visit-hero,.about-hero{padding-top:145px}.gallery-item:after{display:none}}
 @media(max-width:560px){.actions{width:100%}.actions .btn{flex:1}.hero-location{font-size:10px}.section-header h2{font-size:47px}.process-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.gallery-grid{grid-auto-rows:130px}.page-hero-media{height:290px}.page-hero h1,.about-hero h1,.visit-hero h1{font-size:57px}.service-intro h2{font-size:46px}.menu-row{grid-template-columns:1fr;gap:12px}.menu-tag{justify-self:start}.cta-band h2{font-size:56px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
+:root{--ink:#211f1b;--muted:#777168;--soft:#f5f1e8;--line:rgba(45,38,29,.12);--black:#211f1b;--white:#fffdf8;--acid:#c66d4b;--clay:#c66d4b;--r:25px;--max:1240px}
+html{background:#f8f5ee;scroll-padding-top:100px}
+body{background:#fbf9f4;color:var(--ink);font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+::selection{background:#c66d4b;color:#fff}
+.container{width:min(var(--max),calc(100% - 52px))}
+.eyebrow{font-size:10px;letter-spacing:.16em;color:#9a654f}
+.eyebrow:before{background:var(--clay)}
+/* Hippie Cafe-inspired floating navigation and softer editorial identity */
+.nav{top:17px;width:min(calc(100% - 32px),1100px);height:66px;padding:7px 9px 7px 23px;background:rgba(255,253,248,.88);border:1px solid rgba(255,255,255,.85);box-shadow:0 12px 42px rgba(54,42,28,.10);color:var(--ink)}
+.nav.scrolled{background:rgba(255,253,248,.97);box-shadow:0 15px 48px rgba(54,42,28,.13)}
+.brand{font-family:"Fraunces",Georgia,serif;font-size:22px;font-weight:500;letter-spacing:-.055em;color:var(--ink)}
+.brand-dot{width:9px;height:9px;background:var(--clay)}
+.links button{color:#746d63;font-size:12px;font-weight:700;padding:11px 15px}
+.links button:hover,.links button.active{color:#fff;background:var(--ink)}
+.nav-cta{background:var(--clay);color:#fff;border-radius:999px;padding:0 21px}
+.nav-cta:hover{background:#a95337}
+.menu-btn{background:var(--ink)}
+/* Rounded, photo-led hero */
+.hero{min-height:calc(100svh - 30px);margin:15px 15px 0;border-radius:30px;background-image:linear-gradient(180deg,rgba(20,18,15,.08),rgba(20,18,15,.15) 34%,rgba(20,18,15,.82)),url('Screenshot_20260903_045024_Maps.jpg');background-position:center;background-size:cover}
+.hero:after{background:linear-gradient(90deg,rgba(24,21,17,.20),transparent 70%)}
+.hero-inner{width:min(var(--max),calc(100% - 70px));padding:190px 0 62px}
+.hero-top{margin-bottom:clamp(50px,10vh,105px)}
+.hero-location{border-radius:999px;background:rgba(255,253,248,.15);border-color:rgba(255,253,248,.3);font-size:11px}
+.hero h1{max-width:1000px;font-family:"Fraunces",Georgia,serif;font-size:clamp(68px,10vw,142px);font-weight:400;line-height:.87;letter-spacing:-.075em}
+.hero h1 .outline{-webkit-text-stroke:1px rgba(255,253,248,.85);font-style:italic}
+.hero-description{max-width:530px}
+.hero-description p{font-size:16px;line-height:1.7;color:rgba(255,253,248,.88)}
+.btn{min-height:50px;padding:0 21px;border-radius:999px;font-size:12px;letter-spacing:.01em}
+.btn.accent{background:var(--clay);border-color:var(--clay);color:#fff}
+.btn.accent:hover{background:#a95337}
+.btn.ghost{background:rgba(255,253,248,.13);border-color:rgba(255,253,248,.45);color:#fff}
+.scroll-indicator{width:48px;height:48px;border-color:rgba(255,253,248,.55)}
+/* Warm ticker and airy homepage rhythm */
+.marquee{background:#eee7da;color:#4a4035;border:0}
+.marquee span{font-size:10px;letter-spacing:.13em;padding:17px 24px}
+.marquee span:after{color:var(--clay);content:"✳"}
+.intro{padding:115px 0 105px}
+.intro-number{color:#a17a64;font-size:11px;letter-spacing:.14em}
+.intro-copy h2,.section-header h2,.page-hero h1,.service-intro h2,.menu-category h2,.gallery-head h1,.about-hero h1,.visit-hero h1,.cta-band h2{font-family:"Fraunces",Georgia,serif;font-weight:400;letter-spacing:-.055em}
+.intro-copy h2{font-size:clamp(43px,5.4vw,76px);line-height:.98}
+.intro-copy h2 em,.about-hero h1 em{color:var(--clay)}
+.intro-copy p{font-size:16px;color:#71695f;line-height:1.8}
+.feature-card{border-radius:25px}
+.feature-card:before{background:linear-gradient(180deg,transparent 5%,rgba(24,20,16,.75))}
+.feature-label{border-radius:999px;background:rgba(255,253,248,.15);font-size:9px}
+.feature-card h3{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:36px}
+.services-preview{background:#f1ece2}
+.section-header h2{font-size:clamp(45px,6vw,78px);line-height:.96}
+.section-header p{font-size:15px;line-height:1.75;color:#71695f}
+.service-grid{gap:13px}
+.service-card{min-height:260px;padding:30px;border:1px solid rgba(67,53,37,.07);border-radius:23px;background:#fffdf8;box-shadow:0 8px 25px rgba(55,43,28,.035)}
+.service-card:hover{background:#302a23;color:#fff;transform:translateY(-5px)}
+.service-icon{border-color:#e8dfd2;color:var(--clay)}
+.service-card:hover .service-icon{background:var(--clay);color:#fff}
+.service-card h3{font-family:"Fraunces",Georgia,serif;font-size:32px;font-weight:400}
+.service-card p{font-size:14px;line-height:1.7;color:#777168}
+.service-card:hover p{color:#d0c7bb}
+.image-panel,.showcase-card{border-radius:25px}
+.quote{background:#eee7da;color:var(--ink)}
+.quote blockquote{font-family:"Fraunces",Georgia,serif;font-weight:400}
+.quote cite{color:#8a7664}
+/* Page headers: warm canvas, generous serif typography */
+.page-hero{padding:175px 0 70px;background:#f1ece2;color:var(--ink)}
+.page-hero h1{font-size:clamp(60px,8vw,116px)}
+.page-hero h1 .lime{color:var(--clay)}
+.page-hero-copy{color:#746c61;font-size:15px}
+.page-kicker{color:var(--clay)}
+.page-hero-media{border-radius:25px;box-shadow:0 20px 55px rgba(53,41,27,.10)}
+.service-intro{padding:92px 0 70px}
+.service-intro p{font-size:16px;line-height:1.8;color:#71695f}
+.service-note{background:#f4efe6;border-color:#e6ddd0;color:#71695f;border-radius:17px}
+.service-note strong{color:var(--ink)}
+.menu-category{border-color:#e7dfd3}
+.menu-number{color:#a17a64;font-size:10px}
+.menu-category h2{font-size:clamp(39px,4.5vw,62px)}
+.menu-category-desc,.menu-row p{color:#746c61;line-height:1.7}
+.menu-row{border-color:#e7dfd3;padding:27px 0}
+.menu-row h3{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:23px}
+.menu-tag{background:#eee7da;color:#795d4d;border:1px solid #e4d7c8}
+.process{background:#f1ece2}
+.process-card{background:#fffdf8;border:1px solid rgba(67,53,37,.07);border-radius:22px}
+.process-card h3{font-family:"Fraunces",Georgia,serif;font-weight:500}
+.cta-band{background:#302a23;color:#fff}
+.cta-band .eyebrow{color:#e7a58b}
+.cta-band .eyebrow:before{background:#e7a58b}
+.cta-band h2{font-size:clamp(52px,7vw,92px)}
+.cta-band p{color:#d0c7bb}
+/* Gallery, about and visit keep the cafe's card language */
+.gallery-head{padding:175px 0 65px}
+.gallery-head h1{font-size:clamp(65px,9vw,132px)}
+.gallery-head h1 .lime{color:var(--clay)}
+.gallery-head p{font-size:16px;color:#71695f}
+.gallery-grid{gap:13px}
+.gallery-item{border-radius:21px;background:#e9e1d5}
+.gallery-item:after{background:rgba(255,253,248,.92);color:#332b23}
+.about-hero{background:#f1ece2}
+.about-hero h1{font-size:clamp(62px,9vw,126px)}
+.about-copy p{font-size:16px;line-height:1.8;color:#71695f}
+.values{background:#302a23}
+.values .section-header p{color:#d0c7bb}
+.value-card{background:#383128;border-color:#51463a;border-radius:23px}
+.value-card span{color:#e7a58b}
+.value-card h3{font-family:"Fraunces",Georgia,serif;font-weight:400}
+.value-card p{color:#d0c7bb}
+.visit-hero{padding:175px 0 80px}
+.visit-hero h1{font-size:clamp(65px,9vw,126px)}
+.info-card{background:#f1ece2;border-radius:23px}
+.info-card.dark{background:#302a23}
+.info-card h2{font-family:"Fraunces",Georgia,serif;font-size:36px;font-weight:400}
+.info-row{border-color:#e2d9cc}
+.address{color:#71695f}
+.map-wrap{border-radius:24px;box-shadow:0 15px 45px rgba(53,41,27,.08)}
+.before{background:#eee7da;color:var(--ink)}
+.before .section-header p{color:#71695f}
+.before .eyebrow{color:var(--clay)}
+.before .eyebrow:before{background:var(--clay)}
+.before-card{border-color:#ded3c4;border-radius:22px;background:#f8f5ee}
+.before-card h3{font-family:"Fraunces",Georgia,serif;font-size:27px;font-weight:500}
+.before-card p{color:#71695f}
+.lightbox{background:rgba(27,23,19,.94)}
+.lightbox-close{border-radius:50%;background:#fffdf8;color:#302a23}
+.lightbox-caption{color:#eee7da}
+.footer{background:#211f1b}
+.footer-brand{font-family:"Fraunces",Georgia,serif;font-weight:400}
+.footer-brand span{color:#e7a58b}
+.footer-copy{color:#c0b7aa}
+.footer h3{color:#b09a85}
+.footer button,.footer a{color:#eee7da}
+.footer button:hover,.footer a:hover{color:#e7a58b}
+.footer-bottom{color:#a99d8e}
+.mobile-cta{background:rgba(255,253,248,.93);border-color:#fff;box-shadow:0 12px 40px rgba(53,41,27,.18)}
+.mobile-cta a{background:#302a23}
+.mobile-cta a:first-child{background:var(--clay);color:#fff}
+@media(max-width:900px){
+ .container{width:calc(100% - 32px)}
+ .nav{top:10px;height:59px;padding-left:17px}
+ .links,.nav>.nav-cta{display:none}
+ .menu-btn{display:grid;place-items:center}
+ .hero{min-height:calc(78svh - 10px);margin:8px 8px 0;border-radius:23px}
+ .hero-inner{width:calc(100% - 38px);padding:150px 0 40px}
+ .hero-top{margin-bottom:clamp(42px,8vh,70px)}
+ .hero h1{font-size:clamp(59px,13vw,104px)}
+ .hero-bottom{gap:23px}
+ .hero-description p{font-size:15px}
+ .page-hero{padding-top:140px}
+ .gallery-head,.visit-hero,.about-hero{padding-top:140px}
+ .mobile-cta{border-radius:21px}
+}
+@media(max-width:560px){
+ .hero{min-height:76svh;margin:8px 8px 0;border-radius:21px}
+ .hero-inner{width:calc(100% - 34px);padding:128px 0 30px}
+ .hero-top{gap:10px;align-items:flex-start;flex-direction:column;margin-bottom:48px}
+ .hero h1{font-size:clamp(52px,13.5vw,76px);line-height:.91}
+ .hero-description p{font-size:13px}
+ .hero-bottom{margin-top:26px}
+ .actions{width:100%}
+ .actions .btn{flex:1}
+ .section{padding:75px 0}
+ .intro{padding:76px 0}
+ .intro-grid{gap:23px}
+ .intro-copy h2{font-size:46px}
+ .section-header h2{font-size:48px}
+ .service-grid{grid-template-columns:1fr}
+ .page-hero h1,.about-hero h1,.visit-hero h1{font-size:59px}
+ .page-hero-media{height:275px;margin-top:36px}
+ .gallery-head h1{font-size:65px}
+ .gallery-grid{gap:8px}
+ .gallery-item{border-radius:14px}
+ .footer{padding-bottom:105px}
+}
+@media(prefers-reduced-motion:reduce){.hero,.hero:after,.hero h1,.hero-inner,.feature-card,.service-card{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
