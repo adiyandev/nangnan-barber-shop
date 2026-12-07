@@ -49,6 +49,17 @@
 @media(max-width:900px){.container{width:min(var(--max),calc(100% - 32px))}.nav{height:58px;top:10px;padding-left:17px}.links,.nav>.nav-cta{display:none}.menu-btn{display:grid;place-items:center}.section{padding:85px 0}.section-header,.intro-grid,.page-hero-grid,.service-intro-grid,.about-copy-grid,.visit-grid,.cta-band-grid{grid-template-columns:1fr;gap:28px}.feature-grid{grid-template-columns:1fr;grid-template-rows:repeat(3,300px)}.feature-card.large{grid-row:auto}.service-grid{grid-template-columns:1fr}.image-strip{grid-template-columns:1fr}.image-panel,.image-panel.small{min-height:330px}.process-grid{grid-template-columns:1fr 1fr}.showcase-grid{grid-template-columns:1fr}.showcase-card{min-height:390px}.menu-category-head{grid-template-columns:1fr;gap:12px}.value-grid{grid-template-columns:1fr}.before-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.gallery-item,.gallery-item:nth-child(n){grid-column:span 1;grid-row:span 2}.gallery-item:nth-child(1),.gallery-item:nth-child(5),.gallery-item:nth-child(9),.gallery-item:nth-child(10),.gallery-item:nth-child(14){grid-column:span 2;grid-row:span 3}.page-hero-media{height:360px}.footer-top,.footer-bottom{flex-direction:column}.footer-grid{grid-template-columns:1fr 1fr}.mobile-cta{position:fixed;z-index:120;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:7px;background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.75);border-radius:22px;backdrop-filter:blur(20px);box-shadow:0 12px 40px rgba(0,0,0,.2)}.mobile-cta a{height:46px;display:grid;place-items:center;border-radius:16px;background:#111;color:#fff;font-size:13px;font-weight:800}.mobile-cta a:first-child{background:var(--acid);color:#111}.scroll-indicator{display:none}.hero-inner{padding-top:145px}.hero-top{margin-bottom:60px}.hero-bottom{flex-direction:column;align-items:flex-start}.hero h1{font-size:clamp(58px,17vw,100px)}.hero-description p{font-size:16px}.page-hero{padding-top:145px}.gallery-head,.visit-hero,.about-hero{padding-top:145px}.gallery-item:after{display:none}}
 @media(max-width:560px){.actions{width:100%}.actions .btn{flex:1}.hero-location{font-size:10px}.section-header h2{font-size:47px}.process-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.gallery-grid{grid-auto-rows:130px}.page-hero-media{height:290px}.page-hero h1,.about-hero h1,.visit-hero h1{font-size:57px}.service-intro h2{font-size:46px}.menu-row{grid-template-columns:1fr;gap:12px}.menu-tag{justify-self:start}.cta-band h2{font-size:56px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* language switcher */
+.nav-actions{display:flex;align-items:center;gap:9px}
+.language-switch{height:42px;padding:0 13px;display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(0,0,0,.1);border-radius:999px;background:rgba(255,255,255,.72);color:#333;font-size:11px;font-weight:800;white-space:nowrap;transition:.25s}
+.language-switch:hover{background:#f3eee6;transform:translateY(-1px)}
+.language-flag{font-size:15px;line-height:1}
+.language-code{opacity:.55;transition:.2s}
+.language-divider{color:#bbb;font-weight:500}
+html[lang="en"] .language-code:first-of-type,html[lang="th"] .language-code:last-of-type{opacity:1;color:#111}
+@media(max-width:900px){.nav-actions{margin-left:auto;margin-right:9px}.nav-actions .nav-cta{display:none}.language-switch{height:40px;padding:0 10px}.menu-btn{flex:none}}
+
 </style>
 <style>
 
@@ -237,7 +248,10 @@ body{background:#fbf9f4;color:var(--ink);font-family:"DM Sans",-apple-system,Bli
     <button data-nav="about" onclick="showPage('about')">About</button>
     <button data-nav="visit" onclick="showPage('visit')">Visit</button>
   </div>
-  <a class="nav-cta" href="tel:+66855423619">Call NangNan</a>
+  <div class="nav-actions">
+    <button class="language-switch" id="languageSwitch" type="button" aria-label="Switch language to Thai"><span class="language-flag">🇬🇧</span><span class="language-code">EN</span><span class="language-divider">/</span><span class="language-flag">🇹🇭</span><span class="language-code">TH</span></button>
+    <a class="nav-cta" href="tel:+66855423619">Call NangNan</a>
+  </div>
   <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
 </nav>
 
@@ -359,5 +373,58 @@ document.getElementById('lightboxClose').addEventListener('click',closeLb);lb.ad
 const hero=document.querySelector('.hero');window.addEventListener('scroll',()=>{if(hero&&document.getElementById('page-home').classList.contains('active')&&matchMedia('(min-width:901px)').matches){hero.style.backgroundPosition=`center calc(50% + ${scrollY*.08}px)`}},{passive:true});
 syncFromHash();initReveal();
 </script>
+
+<script>
+/* English / Thai language support */
+const translationsTH = {
+"Home":"หน้าแรก","Services":"บริการ","Gallery":"แกลเลอรี","About":"เกี่ยวกับเรา","Visit":"การเดินทาง",
+"Call NangNan":"โทรหา NangNan","Call":"โทร","Directions":"เส้นทาง",
+"THE PLACE, YOUR STYLE.":"สถานที่ที่ใช่ ในสไตล์ของคุณ","A local place for a fresh look.":"ร้านทำผมท้องถิ่นสำหรับลุคใหม่ของคุณ",
+"BARBER SHOP & SALON":"ร้านตัดผมและเสริมสวย","Explore services":"ดูบริการ","See the space":"ชมบรรยากาศร้าน",
+"Find your look.":"ค้นหาสไตล์ที่ใช่","A better visit.":"ประสบการณ์ที่ดีกว่า",
+"Haircuts":"ตัดผม","Women’s hair":"บริการผมสำหรับผู้หญิง","Styling":"จัดแต่งทรงผม",
+"Simple from start to finish.":"ง่ายตั้งแต่ต้นจนจบ","Choose your look":"เลือกทรงที่ต้องการ","Talk it through":"พูดคุยรายละเอียด",
+"Get the service":"รับบริการ","Leave feeling fresh":"กลับไปพร้อมลุคใหม่",
+"The place, in pictures.":"บรรยากาศร้านผ่านภาพถ่าย","Browse the photos from NangNan and get a feel for the shop before you arrive. Tap any image to view it larger.":"ชมภาพถ่ายของ NangNan เพื่อทำความรู้จักกับร้านก่อนมาเยือน แตะที่ภาพเพื่อดูขนาดใหญ่",
+"A local place for a fresh look.":"ร้านท้องถิ่นสำหรับลุคใหม่ของคุณ",
+"A better visit.":"ประสบการณ์ที่ดีกว่า","Listen first.":"รับฟังคุณก่อน","Keep it local.":"ใกล้ชิดชุมชน","Make it yours.":"เป็นสไตล์ของคุณ",
+"See you in Rayong.":"แล้วพบกันที่ระยอง","Opening hours":"เวลาเปิดทำการ","Address":"ที่อยู่","Contact":"ติดต่อ",
+"BEFORE YOU VISIT":"ก่อนมาเยือน","Keep it simple.":"เตรียมตัวง่าย ๆ","Have a reference?":"มีรูปทรงผมที่ชอบไหม?","Need something specific?":"ต้องการบริการเฉพาะไหม?","First time here?":"มาครั้งแรกใช่ไหม?","Monday?":"วันจันทร์?",
+"READY WHEN YOU ARE":"พร้อมต้อนรับคุณ","Have a look in mind?":"มีทรงผมในใจแล้วหรือยัง?","Call NangNan for the latest service availability, pricing and appointment information.":"โทรหา NangNan เพื่อสอบถามบริการ ราคา และข้อมูลการนัดหมายล่าสุด",
+"Get directions":"ดูเส้นทาง","Open in Maps":"เปิดในแผนที่","Plan your visit":"วางแผนการเดินทาง","The atmosphere":"บรรยากาศร้าน","Inside NangNan":"ภายใน NangNan",
+"© 2026 NangNan Barber Shop & Salon":"© 2026 NangNan Barber Shop & Salon","Rayong · Thailand":"ระยอง · ประเทศไทย",
+"Monday":"วันจันทร์","Tuesday":"วันอังคาร","Wednesday":"วันพุธ","Thursday":"วันพฤหัสบดี","Friday":"วันศุกร์","Saturday":"วันเสาร์","Sunday":"วันอาทิตย์","Closed":"ปิด","Ask shop":"สอบถามที่ร้าน","Consult":"ปรึกษาก่อน","Call ahead":"โทรสอบถามล่วงหน้า","Bring photo":"นำรูปมาเป็นตัวอย่าง",
+"Fresh cut":"ตัดผมทรงใหม่","New style":"ทรงใหม่","Maintenance":"ตัดแต่งทรง","Cut & shape":"ตัดและจัดทรง","Everyday finish":"จัดทรงประจำวัน","Reference look":"ทรงตัวอย่าง",
+"THE IDEA":"แนวคิดของเรา","WHAT MATTERS":"สิ่งที่เราใส่ใจ","NANGNAN / ABOUT":"NANGNAN / เกี่ยวกับเรา","NANGNAN / VISIT":"NANGNAN / การเดินทาง","NANGNAN / GALLERY":"NANGNAN / แกลเลอรี",
+"Explore":"สำรวจ","Hours":"เวลาเปิดทำการ"
+};
+const languageSwitch=document.getElementById('languageSwitch');
+let currentLanguage=localStorage.getItem('nangnan-language')==='th'?'th':'en';
+function applyLanguage(language){
+  currentLanguage=language;
+  document.documentElement.lang=language;
+  document.querySelectorAll('.language-code').forEach((el,i)=>el.style.opacity=(language==='en'?i===0:i===1)?'1':'.48');
+  languageSwitch?.setAttribute('aria-label',language==='en'?'Switch language to Thai':'เปลี่ยนภาษาเป็นอังกฤษ');
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(node=>{
+    if(!node.__englishText)node.__englishText=node.nodeValue;
+    const original=node.__englishText;
+    const key=original.trim();
+    if(language==='th'&&translationsTH[key])node.nodeValue=original.replace(key,translationsTH[key]);
+    else node.nodeValue=original;
+  });
+  document.querySelectorAll('[data-mobile]').forEach(button=>{
+    const key=button.dataset.mobile;
+    const label={home:'Home',services:'Services',gallery:'Gallery',about:'About',visit:'Visit'}[key];
+    button.textContent=language==='th'?translationsTH[label]:label;
+  });
+  document.title=language==='th'?'NangNan Barber Shop & Salon — ระยอง':'NangNan Barber Shop & Salon — Rayong';
+  localStorage.setItem('nangnan-language',language);
+}
+languageSwitch?.addEventListener('click',()=>applyLanguage(currentLanguage==='en'?'th':'en'));
+applyLanguage(currentLanguage);
+</script>
+
 </body>
 </html>
